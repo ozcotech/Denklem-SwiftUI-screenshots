@@ -7,4 +7,6 @@ Pictures of **DENKLEM**, the mediation fee calculator for iPhone.
 
 App and source code: [ozcotech/Denklem-SwiftUI](https://github.com/ozcotech/Denklem-SwiftUI)
 
-License: [MIT](LICENSE)
+## License
+
+All rights reserved, see [LICENSE](LICENSE). The MIT License of the app covers its source code only, not its name, icons and pictures.
